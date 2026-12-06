@@ -37,4 +37,4 @@ High school senior in Santo Domingo, Dominican Republic, heading into Computer /
 ![WPILib](https://img.shields.io/badge/WPILib-FRC-blue?style=flat)
 
 ### 📫 Reach me
-[LinkedIn](https://linkedin.com/in/yegor-afanaseva-249090343/) · yegorcity@gmail.com
+[LinkedIn](https://linkedin.com/in/yegor-afanaseva-249090343/) · 12794@cms.edu.do
