@@ -18,7 +18,6 @@ High school senior in Santo Domingo, Dominican Republic, heading into Computer /
 - 🥈 2nd place, Olimpiada Dominicana de Informática 2026
 - Represented the DR at the Caribbean Olympiad in Informatics and the Olimpiada Iberoamericana de Informática
 - President of my school's Competitive Programming club
-- Codeforces: [YOUR_HANDLE](https://codeforces.com/profile/YOUR_HANDLE) · oj.uz: [YOUR_HANDLE](https://oj.uz/profile/YOUR_HANDLE)
 
 ### 🛠️ Building
 - 🏥 **Co-founder of [Dr-Enlace](https://dr-enlace.com)**, a directory connecting patients with verified doctors in the Dominican Republic
